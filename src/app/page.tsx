@@ -35,7 +35,7 @@ export default function Home() {
   const [addTuika, setAddTuika] = useState<number>(0);
   const [addText, setAddText] = useState<string>("");
 
-
+  const checktext = (setAddText);//kokokara
 
 
   return (
@@ -45,8 +45,9 @@ export default function Home() {
           setAddTuika(addTuika + 1);
           setAddText(addText);
         }}>追加</button>
-        <input type="text" className="border border-black" />
-        <div>{addTuika}</div>
+        <input type="text" value={addText} onChange={(e) => checktext(e.target.value)} className="border border-black" />
+        <div>{addText}</div>
+
       </div>
     </>
 
